@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sachin Abinash — Software Engineer (AI &amp; Full-Stack)</title>
+  <meta
+    name="description"
+    content="Portfolio of Sachin Abinash, a Software Engineer specializing in AI &amp; Full-Stack systems — local LLM/VLM inference, INT8 edge ML, and production web &amp; mobile platforms."
+  />
+  <meta name="theme-color" content="#ffffff" />
+
+  <!-- Minimal Swiss SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230A0A0A'/%3E%3Crect x='19' y='19' width='8' height='8' fill='%23E8531E'/%3E%3C/svg%3E"
+  />
+
+  <!-- Anti-Flash Theme Bootstrap (Light-First Default) -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("portfolio-theme");
+        if (saved === "dark" || saved === "light") {
+          document.documentElement.setAttribute("data-theme", saved);
+          var metaTheme = document.querySelector('meta[name="theme-color"]');
+          if (metaTheme) metaTheme.setAttribute("content", saved === "dark" ? "#0a0a0a" : "#ffffff");
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Editorial Swiss Font Pairing (Graceful System Fallbacks Offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;1,8..60,400&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Screen Reader Live Announcer -->
+  <div id="sr-status" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Sticky Swiss Masthead -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" id="brand-name">
+        <span class="brand-square" aria-hidden="true"></span>
+        <span>Sachin Abinash</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+        <a href="#experience" class="nav-link" data-nav="experience">Experience</a>
+        <a href="#skills" class="nav-link" data-nav="skills">Skills</a>
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="theme-toggle"
+          class="theme-toggle"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span id="theme-label" class="theme-toggle-text">Dark</span>
+        </button>
+
+        <a href="#resume" id="header-resume" class="header-resume">Resume ↗</a>
+
+        <button
+          type="button"
+          id="menu-toggle"
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          Menu
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+      <div class="container">
+        <ul class="mobile-nav-list">
+          <li>
+            <a href="#projects" class="mobile-nav-link" data-mobile-link>
+              <span><span class="mobile-nav-idx">01</span>Projects</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </li>
+          <li>
+            <a href="#experience" class="mobile-nav-link" data-mobile-link>
+              <span><span class="mobile-nav-idx">02</span>Experience</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </li>
+          <li>
+            <a href="#skills" class="mobile-nav-link" data-mobile-link>
+              <span><span class="mobile-nav-idx">03</span>Skills</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </li>
+          <li>
+            <a href="#about" class="mobile-nav-link" data-mobile-link>
+              <span><span class="mobile-nav-idx">04</span>About</span>
+              <span aria-hidden="true">↓</span>
+            </a>
+          </li>
+        </ul>
+        <a href="#resume" id="mobile-resume" class="mobile-nav-cta">Resume ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <div id="top"></div>
+
+    <noscript>
+      <div class="noscript-banner">
+        <strong>JavaScript is disabled.</strong> Enable JavaScript to view the interactive
+        portfolio index and project case studies, or inspect <code>data/portfolio.js</code> directly.
+      </div>
+    </noscript>
+
+    <!-- 00 / Hero & Recruiter Quick-Action Bar -->
+    <section class="hero" aria-labelledby="hero-headline">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="hero-eyebrow" id="hero-role">Software Engineer — AI &amp; Full-Stack</p>
+            <h1 class="hero-headline" id="hero-headline">
+              AI &amp;<br />Full-Stack<span class="accent-dot">.</span>
+            </h1>
+          </div>
+
+          <div class="hero-meta">
+            <p class="hero-summary" id="hero-summary"></p>
+            <div class="availability-line">
+              <div class="availability-status">
+                <span class="status-square" aria-hidden="true"></span>
+                <span id="hero-availability"></span>
+              </div>
+              <p class="availability-location" id="hero-location"></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="action-bar" id="action-bar" aria-label="Recruiter quick actions">
+          <!-- Populated cleanly from data/portfolio.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / Selected Projects Index -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-kicker">01 / Selected Work</span>
+            <h2 class="section-heading" id="projects-heading">Projects Index</h2>
+          </div>
+
+          <div class="filter-group" id="project-filters" role="group" aria-label="Filter projects by category">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <div class="projects-col-header" aria-hidden="true">
+          <span>No.</span>
+          <span>Project</span>
+          <span>Impact &amp; Stack</span>
+          <span>Status</span>
+        </div>
+
+        <div class="projects-list" id="projects-list">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Experience & Education -->
+    <section id="experience" class="section" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-kicker">02 / Background</span>
+            <h2 class="section-heading" id="experience-heading">Experience &amp; Education</h2>
+          </div>
+        </div>
+
+        <div class="timeline-list" id="experience-list">
+          <!-- Populated dynamically -->
+        </div>
+
+        <div class="subsection-divider" id="education-block">
+          <h3 class="subsection-kicker">Education</h3>
+          <div class="timeline-list" id="education-list">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Grouped Technical Skills Matrix -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-kicker">03 / Capabilities</span>
+            <h2 class="section-heading" id="skills-heading">Technical Skills</h2>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / About ("Beyond the Code") -->
+    <section id="about" class="section" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-title-group">
+            <span class="section-kicker">04 / Personal</span>
+            <h2 class="section-heading" id="about-heading">Beyond the Code</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-narrative" id="about-narrative">
+            <!-- Populated dynamically -->
+          </div>
+          <dl class="about-facts" id="about-facts">
+            <!-- Populated dynamically -->
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Closing Recruiter Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <p class="footer-cta-label">Get in touch</p>
+          <h2 class="footer-cta-heading">Let’s build something meaningful.</h2>
+        </div>
+        <div class="footer-actions" id="footer-actions">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span id="footer-copyright"></span>
+        <div class="footer-links" id="footer-links">
+          <!-- Populated dynamically -->
+        </div>
+        <span class="kbd-hint" aria-hidden="true">
+          <span><kbd>T</kbd> theme</span>
+          <span><kbd>Esc</kbd> close</span>
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Slide-Over Case-Study Drawer -->
+  <div
+    id="case-drawer"
+    class="drawer-root"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="drawer-title"
+    hidden
+  >
+    <div class="drawer-backdrop" id="drawer-backdrop"></div>
+    <div class="drawer-panel" id="drawer-panel">
+      <div class="drawer-header">
+        <span class="drawer-kicker" id="drawer-kicker">01 · Case Study</span>
+        <button type="button" class="drawer-close" id="drawer-close" aria-label="Close case study">
+          Close ✕
+        </button>
+      </div>
+
+      <div class="drawer-body" id="drawer-body">
+        <!-- Populated on open -->
+      </div>
+
+      <div class="drawer-footer" id="drawer-footer">
+        <!-- Populated on open -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Zero-Build Standard Scripts (Works on file:// AND GitHub Pages) -->
+  <script src="data/portfolio.js" defer></script>
+  <script src="js/app.js" defer></script>
+</body>
+</html>

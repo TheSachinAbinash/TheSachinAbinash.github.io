@@ -1,0 +1,103 @@
+/* ==========================================================================
+   SWISS DESIGN SYSTEM TOKENS
+   Harmonized with resume palette: paper-white, deep ink, vermilion-orange.
+   Light-first default with crisp WCAG AA dark mode.
+   ========================================================================== */
+
+:root {
+  /* Color Palette — Light (Default, Resume-Matched) */
+  --bg: #ffffff;
+  --bg-subtle: #fafafa;
+  --bg-hover: #f5f5f4;
+  --bg-elevated: #ffffff;
+
+  --ink: #0a0a0a;
+  --ink-secondary: #262626;
+  --ink-muted: #525252;
+  --ink-subtle: #6b6b6b;
+
+  --rule-strong: #111111;
+  --rule: #e4e4e7;
+  --rule-subtle: #efefef;
+
+  /* Signature Vermilion-Orange Accent */
+  --accent: #e8531e;          /* Structural marks, borders, display punctuation */
+  --accent-text: #c43d0e;     /* WCAG AA (>= 5.2:1 on #fff) for small labels & links */
+  --accent-tint: rgba(232, 83, 30, 0.08);
+  --accent-hover: #b23409;
+
+  --btn-primary-bg: #0a0a0a;
+  --btn-primary-fg: #ffffff;
+  --btn-primary-hover: #e8531e;
+
+  --backdrop: rgba(10, 10, 10, 0.45);
+  --shadow-drawer: -12px 0 40px rgba(0, 0, 0, 0.12);
+
+  /* Typography */
+  --font-sans: "Inter", "Helvetica Neue", Helvetica, Arial, system-ui, -apple-system, sans-serif;
+  --font-serif: "Source Serif 4", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", "Fira Code", Consolas, ui-monospace, monospace;
+
+  /* Type Scale */
+  --text-xs: 0.75rem;         /* 12px */
+  --text-sm: 0.875rem;        /* 14px */
+  --text-base: 1rem;          /* 16px */
+  --text-lg: 1.125rem;        /* 18px */
+  --text-xl: 1.25rem;         /* 20px */
+  --text-2xl: 1.5rem;         /* 24px */
+  --text-hero: clamp(2.1rem, 7.8vw, 5.25rem);
+
+  /* Spacing Scale (4px / 0.25rem base) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+
+  /* Layout */
+  --container-max: 1060px;
+  --header-height: 64px;
+  --radius-none: 0px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+
+  /* Motion */
+  --ease-swiss: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 150ms;
+  --duration-base: 240ms;
+}
+
+[data-theme="dark"] {
+  --bg: #0a0a0a;
+  --bg-subtle: #121212;
+  --bg-hover: #1a1a1a;
+  --bg-elevated: #111111;
+
+  --ink: #f5f5f5;
+  --ink-secondary: #e5e5e5;
+  --ink-muted: #a3a3a3;
+  --ink-subtle: #8c8c8c;
+
+  --rule-strong: #404040;
+  --rule: #242424;
+  --rule-subtle: #1c1c1c;
+
+  /* Luminous Vermilion Accent (WCAG AA >= 6.8:1 on #0a0a0a) */
+  --accent: #ff6433;
+  --accent-text: #ff7447;
+  --accent-tint: rgba(255, 100, 51, 0.14);
+  --accent-hover: #ff855e;
+
+  --btn-primary-bg: #f5f5f5;
+  --btn-primary-fg: #0a0a0a;
+  --btn-primary-hover: #ff6433;
+
+  --backdrop: rgba(0, 0, 0, 0.72);
+  --shadow-drawer: -12px 0 48px rgba(0, 0, 0, 0.55);
+}
