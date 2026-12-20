@@ -1,7 +1,7 @@
 /* ==========================================================================
    SWISS DESIGN SYSTEM TOKENS
    Harmonized with resume palette: paper-white, deep ink, vermilion-orange.
-   Light-first default with crisp WCAG AA dark mode.
+   Dark-first default with crisp WCAG AA light mode toggle.
    ========================================================================== */
 
 :root {

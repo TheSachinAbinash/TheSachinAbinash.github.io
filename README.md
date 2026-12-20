@@ -1,50 +1,35 @@
-# GitHub Pages Portfolio — Bold Swiss Editorial
+# Sachin Abinash — Portfolio (`thesachinabinash.github.io`)
 
-A zero-build, pure-typography personal portfolio designed for **Full-Stack & Applied AI/ML Engineers**, harmonized with a classic Swiss print palette (paper-white, deep ink black, and vermilion-orange) plus a persisted Dark mode toggle.
+Live site: **[https://thesachinabinash.github.io](https://thesachinabinash.github.io)**
 
-## Features
+A zero-build, dark-first **Bold Swiss Editorial** portfolio matched to my [resume](assets/Sachin_Abinash_Resume.pdf) (`#0A0A0A` ink ground, paper-white light mode toggle, vermilion-orange `#FF6433` / `#E8531E` accents, and `Inter` / `Source Serif 4` / `JetBrains Mono` typography).
 
-- **Single-File Content Config**: Update every word, project, role, skill, and link in [`data/portfolio.js`](data/portfolio.js).
-- **Zero Build Step**: Pure HTML5, CSS custom properties, and Vanilla JS. Works directly via double-clicking `index.html` (`file://`) or pushing straight to `<username>.github.io`.
-- **Desktop & Mobile Optimized**: Sticky Swiss masthead with dedicated mobile menu, `44px+` touch targets, stacked editorial rows on phones, 12-column index on desktop, and a responsive case-study drawer (right panel on desktop, full sheet on mobile).
-- **Recruiter-Ready UX**: Filterable project index (`All`, `Full-Stack`, `AI / ML`), deep-linkable project case studies (`#project-<id>`), one-click Copy Email, Light/Dark theme persistence (`T` shortcut), and a clean `@media print` CV stylesheet.
+## Highlights
 
-## Project Structure
+- **Zero Build Step**: Pure HTML5, CSS custom properties, and Vanilla JS—runs directly from `file://` or GitHub Pages.
+- **Dark-First with Persisted Light Toggle**: Opens in dark mode by default (`T` keyboard shortcut or header toggle, saved in `localStorage`).
+- **Interactive Case Studies**: Filterable project index (`All`, `AI / ML`, `Full-Stack`) with deep-linkable slide-over drawers (`#project-<id>`), accessible focus trapping, and direct GitHub links.
+- **Print-Ready CV Stylesheet**: Clean `@media print` rules alongside the downloadable [Resume PDF](assets/Sachin_Abinash_Resume.pdf).
+
+## Repository Structure
 
 ```text
-├── index.html          # Semantic HTML5 shell & anti-flash theme bootstrap
+├── index.html                        # Semantic HTML5 shell, OG metadata & theme bootstrap
 ├── data/
-│   └── portfolio.js    # All editable personal content (edit this file!)
+│   └── portfolio.js                  # Portfolio content, projects, experience & skills
 ├── css/
-│   ├── tokens.css      # Color palette (Light/Dark), typography, spacing scale
-│   └── styles.css      # Swiss grid, responsive mobile/desktop & print CSS
+│   ├── tokens.css                    # Swiss color tokens, typography & spacing scale
+│   └── styles.css                    # Responsive layout, drawer & print stylesheet
 ├── js/
-│   └── app.js          # DOM rendering, filters, drawer focus trap, theme toggle
-└── assets/             # Optional: place resume.pdf here
+│   └── app.js                        # DOM rendering, filters, drawer & theme manager
+└── assets/
+    └── Sachin_Abinash_Resume.pdf     # Resume PDF
 ```
 
-## Quick Customization (5 Minutes)
+## Local Preview
 
-1. **Edit your info**: Open [`data/portfolio.js`](data/portfolio.js) and replace the placeholder `profile`, `projects`, `experience`, `education`, `skills`, and `about` entries with your own details.
-2. **Add your Resume PDF** *(optional)*:
-   - Place your PDF at `assets/resume.pdf`.
-   - In `data/portfolio.js`, change `resumeUrl: "print"` to `resumeUrl: "assets/resume.pdf"`.
-   - If you leave `resumeUrl: "print"`, clicking **Resume** triggers the built-in print-to-PDF stylesheet.
-3. **Preview locally**:
-   - Double-click `index.html` directly in your browser, **or**
-   - Run any static server from this folder (e.g. `npx serve .` or `python -m http.server 8000`).
+Open `index.html` directly in a browser, or start any static server:
 
-## Deploy to GitHub Pages (`<username>.github.io`)
-
-1. Create a public GitHub repository named **`<your-username>.github.io`**.
-2. Initialize Git and push this folder to the `main` branch:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial Bold Swiss portfolio"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<your-username>.github.io.git
-   git push -u origin main
-   ```
-3. In your repo's **Settings → Pages**, set **Source** to `Deploy from a branch` → `main` / `(root)`.
-4. Your site will be live at `https://<your-username>.github.io` within ~60 seconds.
+```sh
+python -m http.server 8000
+```

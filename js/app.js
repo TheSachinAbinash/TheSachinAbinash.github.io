@@ -146,10 +146,10 @@
   }
 
   /* --------------------------------------------------------------------------
-     Theme Manager (Light Default + Persisted Dark Mode)
+     Theme Manager (Dark Default + Persisted Light Mode Toggle)
      -------------------------------------------------------------------------- */
   function getCurrentTheme() {
-    return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+    return document.documentElement.getAttribute("data-theme") === "light" ? "light" : "dark";
   }
 
   function applyTheme(theme, shouldAnnounce) {
@@ -400,7 +400,7 @@
             el(
               "div",
               { className: "project-stack" },
-              (proj.stack || []).slice(0, 4).map(function (tech) {
+              (proj.stack || []).map(function (tech) {
                 return el("span", { className: "stack-tag", text: tech });
               })
             ),

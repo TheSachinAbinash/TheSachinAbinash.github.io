@@ -52,8 +52,7 @@ window.PORTFOLIO_DATA = {
       impact: "75.3% person · 93.2% speech accuracy",
       stack: ["Python", "FastAPI", "React", "React Native", "PyTorch", "INT8 Quantization"],
       links: {
-        // Optional: paste the specific repository or demo URL below
-        github: "",
+        github: "https://github.com/TheSachinAbinash/refocus-model-idp",
         demo: "",
       },
       caseStudy: {
@@ -86,7 +85,7 @@ window.PORTFOLIO_DATA = {
       impact: "Offline exact citations · Qwen & Gemma VLMs",
       stack: ["Python", "SQLite", "Qwen", "Gemma", "OCR", "RAG"],
       links: {
-        github: "",
+        github: "https://github.com/TheSachinAbinash/ncert_learning_chatbot",
         demo: "",
       },
       caseStudy: {
@@ -139,17 +138,50 @@ window.PORTFOLIO_DATA = {
           "Running your own production-like Linux, Docker, and GPU infrastructure builds real operational intuition you can't get from toy deployments.",
       },
     },
+    {
+      id: "vriksha-website-redesign",
+      index: "04",
+      title: "Vriksha Storefront",
+      subtitle: "Mobile-First Static Catalogue & Asset Pipeline",
+      categories: ["Full-Stack"],
+      year: "2026",
+      summary:
+        "Mobile-first static catalogue for 330 handcrafted pieces with Sharp responsive WebP generation, SHA-256 asset manifests, WhatsApp enquiry drafts, and Playwright CI.",
+      impact: "90% smaller payload · 4.2× faster mobile LCP",
+      stack: ["HTML / CSS / JS", "Node.js", "Sharp / WebP", "Playwright", "GitHub Actions"],
+      links: {
+        github: "https://github.com/TheSachinAbinash/vriksha-website-redesign",
+        demo: "",
+      },
+      caseStudy: {
+        problem:
+          "A visually dense 330-piece craft catalogue suffered multi-megabyte cold loads (up to 9.38s LCP on throttled mobile) and lacked deterministic asset integrity checks or structured enquiry handoffs.",
+        architecture: [
+          "Built a zero-framework multi-page static site generator emitting dedicated HTML entry points per collection, series, and piece with cache-busted assets.",
+          "Implemented a Sharp responsive WebP pipeline (240, 360, 560, and 760 px) backed by SHA-256 checksummed manifests for 401 source images and 4 self-hosted font subsets.",
+          "Engineered instant client-side search, removable filter chips, scroll-restored history, a 400% progressive-upgrade image viewer, and one-tap WhatsApp enquiry drafts.",
+          "Validated routes, responsive layout, and cold-cache mobile performance with a Playwright E2E suite in GitHub Actions and throttled Chromium benchmarks.",
+        ],
+        metrics: [
+          { value: "−90%", label: "Browse payload (2,731 → 268 KiB)" },
+          { value: "2.22s", label: "Throttled mobile LCP (down from 9.38s)" },
+          { value: "0.00", label: "Median CLS across all entry routes" },
+        ],
+        lessons:
+          "Pre-generated static routes, responsive WebP srcsets, and SHA-256 asset manifests deliver near-instant mobile browsing without framework overhead.",
+      },
+    },
   ],
 
   experience: [
     {
       company: "GH Induction Pvt. Ltd",
       role: "Project Lead, Software Engineering Intern",
-      period: "March 2026 — Present",
+      period: "March 2026 — December 2026",
       location: "",
       highlights: [
-        "Lead a paid client service request management platform (NestJS REST API, MySQL, React web portal, Android and iOS technician apps), now being taken into production.",
-        "Deliver field-service workflows: GPS check-in and geofencing, offline job journals, customer e-signature, push notifications, and PDF job reports.",
+        "Led a paid client service request management platform (NestJS REST API, MySQL, React web portal, Android and iOS technician apps), taken into production.",
+        "Delivered field-service workflows: GPS check-in and geofencing, offline job journals, customer e-signature, push notifications, and PDF job reports.",
         "Built an advisory AI summary spanning five technical document categories per ticket.",
         "Set up shared TypeScript API contracts, GitHub Actions checks (tests, builds, Playwright), and a Dokploy staging environment.",
       ],
@@ -209,8 +241,8 @@ window.PORTFOLIO_DATA = {
     ],
     facts: [
       {
-        label: "Currently leading",
-        value: "Paid client service request management platform (web + iOS/Android) at GH Induction Pvt. Ltd",
+        label: "Recent role",
+        value: "Project Lead Intern at GH Induction Pvt. Ltd (Mar–Dec 2026) — shipped a production web & mobile field-service platform; now open to new roles.",
       },
       {
         label: "Building on the side",
